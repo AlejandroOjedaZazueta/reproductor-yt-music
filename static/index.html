@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor Local YTM</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-row">
+            <h1>Reproductor Local YTM</h1>
+            <label class="radio-toggle">
+                <input type="checkbox" id="radioToggle" checked>
+                <span>Radio infinita</span>
+            </label>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Buscar canción o artista...">
+            <button id="searchBtn">Buscar</button>
+        </div>
+        
+        <div id="status" class="status"></div>
+        <ul id="resultsList" class="results"></ul>
+
+        <section class="queue-section">
+            <div class="queue-header">
+                <h2>Cola de reproducción (<span id="queueCount">0</span>)</h2>
+                <div class="queue-actions">
+                    <button id="nextBtn" class="secondary-btn" title="Saltar a la siguiente">Siguiente ▶</button>
+                    <button id="clearQueueBtn" class="secondary-btn" title="Limpiar cola">Limpiar</button>
+                </div>
+            </div>
+            <ul id="queueList" class="queue-list"></ul>
+        </section>
+    </div>
+
+    <div class="player-bar">
+        <div id="nowPlaying">Selecciona una canción para reproducir</div>
+        <audio id="audioPlayer" controls></audio>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
